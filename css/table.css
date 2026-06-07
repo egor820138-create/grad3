@@ -1,0 +1,49 @@
+body{
+    background-color: cornflowerblue;
+}
+p{
+    font-size: 50px;
+    color: yellow;
+}
+table{
+    border: double 5px green;
+    width: 50%;
+    font-size: 24px;
+    
+}
+th,td{
+    border: solid darkgreen 2px;
+    width:  25%;
+    height: 1cm;
+}
+tr:hover{
+    background-color: antiquewhite;
+}
+td:hover{
+    background-image: url(https://www.bing.com/th/id/OGC.00872ea222565f4ae1656f4e69a99e6c?o=7&pid=1.7&rm=3&rurl=https%3a%2f%2fwww.icegif.com%2fwp-content%2fuploads%2f2025%2f04%2frainbow-icegif-8.gif&ehk=X4KpaIhpxBPlegQjvF%2bXXgSVvUs1CXD9InFnBG02b5g%3d);
+    font-weight: bolder;
+    text-align: center;
+    font-size: 1.2em;
+    color: white;
+    text-transform: uppercase;
+    cursor: pointer;
+}
+tr:nth-child(even){
+    background-color: lightcoral;
+}
+.ss{
+    border: dotted;
+    text-align: right;
+    vertical-align: bottom;
+
+}
+caption{
+    text-transform: uppercase;
+    font-family: cursive;
+    font-size: 1.2em;
+    font-weight: 900;
+    color: gold;
+    background: linear-gradient( to left,red, orange, yellow, green, blue, indigo and violet);
+}
+
+

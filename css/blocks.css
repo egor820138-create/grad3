@@ -1,0 +1,91 @@
+body{
+    background-color: salmon;
+}
+p{
+    font-size: 50px;
+    color: darkcyan;
+    background-color: lightgreen;
+    display: block;
+
+}
+span{
+    color: blueviolet;
+    border: dotted red 5px;
+    display: block;
+}
+ul{
+    list-style: none;
+}
+li{
+    background-color: darkmagenta;
+    display: inline-block;
+    border: dashed 5px darkblue;
+    font-size: 24px;
+    padding: 5px; 10px
+
+display: none;
+}
+li:hover{
+    background-color: lightgoldenrodyellow;
+    cursor: pointer;
+}
+#d1{
+    background-color: khaki;
+  font-size: 24px;
+  width: 500px;
+  height: 500px;
+  border-style: double;
+  border-width: 30px;
+  border-color: fuchsia darkmagenta darkorchid purple;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+#d2{
+     width: 800px;
+     height: 600px;
+     border-style: double dotted dashed solid;
+  border-width: 30px;
+  border-color: fuchsia darkmagenta darkorchid purple;
+  margin-top: 50px;
+  border-radius:  5% 10%;
+}
+#d3,#d4{
+    width: 900px;
+height: 150px;
+background-color: yellowgreen;
+margin: 50px;
+border-width: 30px;
+padding: 50px;
+}
+   #d3{
+    border-style: ridge  none;
+    border-color: thistle;
+    
+   }
+   #d4{
+    border-style: groove;
+    border-color: darkolivegreen;
+   }
+    #d5{
+width: 800px;
+     height: 600px;
+
+  border-width: 30px;
+  border-color: fuchsia darkmagenta darkorchid purple;
+  margin-top: 50px;
+  border-radius:  5% 10%;
+
+}
+#d7{
+    font-size: 24px;
+  width: 500px;
+  height: 500px;
+  border-style: double;
+  border-width: 30px;
+  border-color: yellow green red;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+    

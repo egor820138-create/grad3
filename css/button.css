@@ -1,0 +1,149 @@
+@import url('https://fonts.googleapis.com/css2?family=Pacifico&display=swap');
+p{
+    font-size: 50px;
+    color: yellow;
+
+}
+a{
+    text-decoration: none;
+}
+.a1{
+border: 5px blue solid;
+border-radius: 25%;
+font-size: 24px;
+padding: 5px 10px;
+color: blue;
+font-family: "Pacifico", cursive;
+  font-weight: 400;
+  font-style: normal;
+  background-color: yellow;
+}
+.a1:hover{
+    background-color: blue;
+    border-color: yellow;
+    color: yellow;
+    box-shadow: 5px 5px green;
+}
+.myButton {
+	box-shadow: 0px 10px 14px -7px #3e7327;
+	background:linear-gradient(to bottom, #77b55a 5%, #72b352 100%);
+	background-color:#77b55a;
+	border-radius:42px;
+	display:inline-block;
+	cursor:pointer;
+	color:#ffffff;
+	font-family:Courier New;
+	font-size:24px;
+	font-weight:bold;
+	padding:9px 14px;
+	text-decoration:none;
+	text-shadow:-4px -5px 1px #5b8a3c;
+}
+.myButton:hover {
+	background:linear-gradient(to bottom, #72b352 5%, #77b55a 100%);
+	background-color:#72b352;
+     box-shadow: 5px 5px green
+}
+.myButton:active {
+	position:relative;
+	top:1px;
+}
+svg:not(:root).svg-inline--fa {
+  overflow: visible;
+}
+
+.svg-inline--fa {
+  display: inline-block;
+  font-size: 24px;
+  height: 1em;
+  overflow: visible;
+  vertical-align: -.125em;
+}
+
+.btn {
+  border-radius: 50px;
+  border-style: initial;
+  border-width: 0;
+  box-shadow: rgba(25, 25, 25, .04) 0 0 1px 0, rgba(0, 0, 0, .1) 0 3px 4px 0;
+  font-family: Arial, sans-serif;
+  font-size: 1em;
+  height: 50px;
+  padding: 0 25px;
+}
+
+.btn svg {
+  margin-right: .5em;
+}
+
+.demo-btn {
+  background-color: green;
+  color: green;
+  cursor: pointer;
+  display: none;
+  transition: all 200ms;
+  transition-behavior: normal;
+}
+
+.demo-btn:hover {
+  background-color: green;
+  transform: scale(1.05);
+}
+
+@media screen and (min-width: 1024px) {
+  .demo-btn {
+    display: inline-block;
+  }
+}
+
+.svg-inline--fa.fa-w-18 {
+  width: 1.125em;
+}
+.muButton {
+	box-shadow:inset -14px -16px 7px -9px #f2fadc;
+	background:linear-gradient(to bottom, #dbe6c4 5%, #9ba892 100%);
+	background-color:#dbe6c4;
+	border-radius:42px;
+	display:inline-block;
+	cursor:pointer;
+	color:#757d6f;
+	font-family:Arial;
+	font-size:24px;
+	font-weight:bold;
+	padding:2px 14px;
+	text-decoration:none;
+	text-shadow:-1px -2px 0px #ced9bf;
+}
+.muButton:hover {
+	background:linear-gradient(to bottom, #9ba892 5%, #dbe6c4 100%);
+	background-color:#9ba892;
+}
+.muButton:active {
+	position:relative;
+	top:1px;
+}
+.mkButton {
+	box-shadow:inset 0px -4px 5px -1px #f5978e;
+	background:linear-gradient(to bottom, #f24537 5%, #c62d1f 100%);
+	background-color:#f24537;
+	border-radius:42px;
+	border:1px solid #d02718;
+	display:inline-block;
+	cursor:pointer;
+	color:#ffffff;
+	font-family:Arial;
+	font-size:24px;
+	font-weight:bold;
+	padding:1px 11px;
+	text-decoration:none;
+	text-shadow:-5px -6px 2px #810e05;
+}
+.mkButton:hover {
+	background:linear-gradient(to bottom, #c62d1f 5%, #f24537 100%);
+	background-color:#c62d1f;
+}
+.mkButton:active {
+	position:relative;
+	top:1px;
+}
+
+
